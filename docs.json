@@ -393,7 +393,8 @@
               "examples/multi-agent/social-algorithms-example",
               "examples/multi-agent/spreadsheet-swarm-example",
               "examples/multi-agent/subagent-registry-example",
-              "examples/social-swarm-patterns"
+              "examples/social-swarm-patterns",
+              "examples/testing-multi-agent-workflows"
             ]
           },
           {
